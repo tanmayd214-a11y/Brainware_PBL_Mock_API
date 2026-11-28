@@ -1,0 +1,31 @@
+Request  1: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request  2: OK          -> {'id': 1, 'name': 'Asha'}
+Request  3: OK          -> {'id': 1, 'name': 'Asha'}
+Request  4: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request  5: TIMEOUT     -> No response from https://api.example.com/users/1 after 5 seconds
+Request  6: OK          -> {'id': 1, 'name': 'Asha'}
+Request  7: OK          -> {'id': 1, 'name': 'Asha'}
+Request  8: OK          -> {'id': 1, 'name': 'Asha'}
+Request  9: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 10: OK          -> {'id': 1, 'name': 'Asha'}
+Request 11: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 12: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 13: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 14: OK          -> {'id': 1, 'name': 'Asha'}
+Request 15: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 16: TIMEOUT     -> No response from https://api.example.com/users/1 after 5 seconds
+Request 17: OK          -> {'id': 1, 'name': 'Asha'}
+Request 18: OK          -> {'id': 1, 'name': 'Asha'}
+Request 19: OK          -> {'id': 1, 'name': 'Asha'}
+Request 20: OK          -> {'id': 1, 'name': 'Asha'}
+Request 21: OK          -> {'id': 1, 'name': 'Asha'}
+Request 22: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 23: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 24: OK          -> {'id': 1, 'name': 'Asha'}
+Request 25: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 26: OK          -> {'id': 1, 'name': 'Asha'}
+Request 27: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 28: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 29: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Request 30: BAD FORMAT  -> Invalid JSON from https://api.example.com/users/1: Expecting property name enclosed in double quotes
+Summary: {'success': 14, 'timeout': 2, 'format_error': 14}
